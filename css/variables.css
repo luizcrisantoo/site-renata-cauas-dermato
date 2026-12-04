@@ -1,0 +1,9 @@
+/* Paleta da Dra. Renata: rosé da logo e pêssego */
+:root {
+  --brand: #a8566a; --brand-strong: #8d4859; --brand-deep: #6f3946; --gold: #fbe9df; --accent: #cfa2ad; --wine: #2f181e; --wine-deep: #221115;
+  --bg-1: #fefbf9; --bg-2: #fdf5f1; --bg-3: #fcede5; --bg-4: #8d4859; --bg-5: #7c404e; --bg-6: #6f3946; --bg-7: #542b35;
+  --text: #2f2326; --text-muted: #6a555a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #fcf0e9; --line: #fdf4ef;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
